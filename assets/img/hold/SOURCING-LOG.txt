@@ -1,0 +1,61 @@
+OmniCompost tool-image sourcing — candidates log (2026-06-15)
+Register target: warm-muted, soft light, airy, editorial (Premium).
+Workflow proven: search -> page -> CDN -> download -> Pillow crop(4:3)+warm-grade -> view.
+
+CHOSEN / WIRED IN
+- scrap-pitcher.jpg  <- Unsplash photo-1604946326876 (stainless pitcher still).
+  Unsplash License (commercial, no attribution). Cropped 4:3 + warm-muted grade. PASS.
+
+CANDIDATES (in _img_candidates/, not wired)
+- compost-bags_cand1.jpg  <- Unsplash photo-1637291454111 (kraft+muslin bag, "2022" tag).
+  Unsplash License. Register PASS; crop out the tag. Good for Compostable Bags.
+- hand-cultivator_cand1.jpg <- Unsplash photo-1541779123709 (spade in autumn soil).
+  Unsplash License. Register PASS but subject = full spade, not a hand cultivator. Atmosphere only.
+- wide-funnel_cand1.jpg <- Openverse/Flickr 17606094200, CC0. Cold museum relic. FAIL register.
+- bucket-tools_cand1.jpg <- Openverse/Flickr 47776649241, CC BY 2.0 (attribution required if used).
+  Dark moody studio. FAIL register.
+
+SOURCE VERDICTS THIS SESSION
+- Unsplash: best register fit; site:search works; CDN downloads. Subjects approximate.
+- Openverse API: fetches fine (JSON); yields Flickr CDN (works) + Wikimedia (403). Pool noisy/amateur.
+- Burst / Pexels: WebSearch site: operator ignored (returns Walmart). Need direct page fetch route.
+- Pixabay: still blocked.
+
+ROUND 2 (2026-06-15)
+FINAL wired:
+- brewing-bucket.jpg <- Unsplash photo-1589630388147 (galvanized pail on wood). Unsplash License. Cropped+graded. PASS.
+TEMP (img/hold/, marked "TEMP —" in products.json alt; provisional, replace with styled shots):
+- tea-pail_TEMP.jpg        <- Unsplash photo-1487530903081 (flowers in pail). Free. Subject weak.
+- compostable-bags_TEMP.jpg<- Unsplash photo-1637291454111 (muslin bag, dated tag). Free.
+- hand-cultivator_TEMP.jpg <- Unsplash photo-1541779123709 (spade in field). Free. Atmosphere.
+- wide-funnel_TEMP.jpg     <- Flickr 17606094200 CC0 (museum funnel). Cold.
+- hose-sprayer_TEMP.jpg    <- Flickr 49867080478 CC BY 2.0 (ATTRIBUTION REQUIRED if shipped).
+- leachate-basin_TEMP.jpg  <- Flickr 53879955893 CC0 (enamel basin).
+- countertop-bin_TEMP.jpg  <- reuse local peel-bowl-marble.jpg (owned).
+- feeding-dowel_TEMP.jpg   <- reuse local tools-wood-door.jpg (owned).
+- shell-cracker_TEMP.jpg   <- reuse local eggshell-pail.jpg (owned).
+- grease-scraper_TEMP.jpg  <- reuse local kitchen-pourover-still.jpg (owned).
+Note: countertop-bin Unsplash hit was a plus.unsplash.com comp (skipped); dowel hit was CC BY-ND (skipped).
+
+--- 2026-06-15 promotions (TEMP -> final) ---
+hose-sprayer.jpg  <- watering-can-seedlings-spray.jpg (owned spray photo; replaces CC BY Flickr TEMP — attribution issue cleared)
+shell-cracker.jpg <- eggshell-pail.jpg (owned, on-register eggshell/calcium-prep context)
+Removed orphaned: hold/hose-sprayer_TEMP.jpg, hold/shell-cracker_TEMP.jpg
+
+ROUND 3 (2026-06-22) — zero new finals; consistent with the utilitarian-product field note.
+Probed for the 8 remaining TEMP slots. Sources behaved as documented:
+- WebSearch site:unsplash.com -> collection pages only (no photo pages). site: still weak.
+- Openverse API works (JSON + direct URLs) but pool is archival/amateur: "crock" -> a CC0
+  museum illustration; "galvanized pail" -> CC BY cat photo. Off-register, skipped.
+- Unsplash direct /s/photos/<term> search pages DO yield photo pages -> CDN extract works.
+Candidates pulled, graded (4:3 + warm-muted), and viewed:
+- countertop-bin: Unsplash photo-1556911220-3bdc5f08618e (cream crock, marble counter).
+  REJECT — on-register light/tone but a legible "LE CREUSET" competitor brand mark on the
+  vessel. Disqualifying for an OmniCompost product shot.
+- tea-pail: Unsplash photo-1716034347798 (metal tub). REJECT — wrong subject (smoking drink
+  cooler with bottles), dark/busy, fails register.
+- hand-cultivator: best Unsplash hit was a plus.unsplash.com premium comp (watermarked) — skip.
+- compostable-bags / kraft-bag search -> only mockups + weak singles, none pulled.
+Verdict: the 8 utilitarian slots still need styled product photography. TEMP placeholders
+remain wired and clearly marked ("TEMP —" alt) in products.json; nothing shipped. Re-probe
+Pixabay/StockSnap/Burst-direct next round.

@@ -1,0 +1,14 @@
+Image sourcing log — about-pages/img/
+_Last updated: 2026-07-09_
+
+rain-barrel-downspout.jpg
+  Source: Unsplash — https://unsplash.com/photos/a-barrel-with-plants-in-it-sPbUckdCbQI
+  CDN: images.unsplash.com/photo-1660952830721-b979e1ec72ba
+  License: Unsplash License (commercial OK, no attribution required)
+  Treatment: landscape 16:9 crop centered on the barrel; warm-muted grade
+    (desat 0.85, +R/-B white balance, contrast 0.97, brightness 1.02); 1400x787.
+  Placed: founder.html §II product-shot slot, 2026-07-09 (replaced the
+    "Photograph of the bin — to be added" placeholder; user-approved).
+  Status: FINAL for the founder-page editorial slot. Not a product photo of the
+    actual digester — the real digester product shot remains a photography-gap
+    item (TWEAKS-PLAN Tier B).

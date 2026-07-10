@@ -1,0 +1,7 @@
+OmniCompost image archive (image bank) — 2026-06-15
+Images no longer referenced by products.json or any page/doc, moved here from assets/img/.
+Restore by moving back to assets/img/ if a future SKU/page needs them.
+Note: several are strong candidates to promote into the TEMP tool slots (img/hold/):
+  - eggshell-pail.jpg / walnut-shells-slats.jpg -> Shell & Bone Cracker (calcium prep)
+  - watering-can-seedlings-spray.jpg -> Fertilizer Hose Sprayer (owned, no attribution — would clear the CC BY TEMP)
+qr-omnicompost.png was NOT archived (functional QR asset for /g/compost).
